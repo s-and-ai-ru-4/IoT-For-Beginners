@@ -1,0 +1,52 @@
+{
+  "python": "3.14.7",
+  "note": "structural rubric only; human review judges the explanation",
+  "scenario_results": [
+    {
+      "index": 0,
+      "name": "model file tampering",
+      "status": "pass",
+      "reasons": []
+    },
+    {
+      "index": 1,
+      "name": "missing asset",
+      "status": "fail",
+      "reasons": [
+        "missing or empty field: asset"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "unrelated control",
+      "status": "review",
+      "reasons": [
+        "control does not address threat category 'network'"
+      ]
+    }
+  ],
+  "recovery_results": [
+    {
+      "index": 0,
+      "name": "missing asset",
+      "status": "fail",
+      "reasons": [
+        "missing or empty field: asset"
+      ]
+    },
+    {
+      "index": 1,
+      "name": "",
+      "status": "fail",
+      "reasons": [
+        "scenario is not an object"
+      ]
+    },
+    {
+      "index": 2,
+      "name": "model file tampering",
+      "status": "pass",
+      "reasons": []
+    }
+  ]
+}
