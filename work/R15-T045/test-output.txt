@@ -1,0 +1,25 @@
+test_allows_same_timestamp_for_different_devices (test_example.TestSensorMessageValidation.test_allows_same_timestamp_for_different_devices)
+Boundary: distinct devices sharing a timestamp are not duplicates. ... ok
+test_callable_adapter_receives_ordered_messages (test_example.TestSensorMessageValidation.test_callable_adapter_receives_ordered_messages)
+Custom callable adapter is invoked with ordered accepted messages. ... ok
+test_cli_invocation_in_fresh_process (test_example.TestSensorMessageValidation.test_cli_invocation_in_fresh_process)
+Verify example.py runs cleanly in a fresh Python process. ... ok
+test_empty_input_returns_empty_lists (test_example.TestSensorMessageValidation.test_empty_input_returns_empty_lists)
+Boundary: empty input yields no accepted or rejected messages. ... ok
+test_mock_limitations_documented (test_example.TestSensorMessageValidation.test_mock_limitations_documented)
+Verify mock adapter limitations are explicitly identified. ... ok
+test_orders_out_of_order_timestamps_for_same_device (test_example.TestSensorMessageValidation.test_orders_out_of_order_timestamps_for_same_device)
+Messages for A at times 2 then 1 are returned in order 1, 2. ... ok
+test_rejects_boolean_and_non_finite_numbers (test_example.TestSensorMessageValidation.test_rejects_boolean_and_non_finite_numbers)
+Failure: booleans and NaN/Inf are rejected as non-numeric. ... ok
+test_rejects_duplicate_device_timestamp_pair (test_example.TestSensorMessageValidation.test_rejects_duplicate_device_timestamp_pair)
+A duplicate A/1 message is rejected and reported. ... ok
+test_rejects_malformed_json_and_missing_fields (test_example.TestSensorMessageValidation.test_rejects_malformed_json_and_missing_fields)
+Failure: malformed JSON, non-object JSON, and missing fields are rejected. ... ok
+test_rejects_string_reading (test_example.TestSensorMessageValidation.test_rejects_string_reading)
+Failure: a string reading is rejected. ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.018s
+
+OK

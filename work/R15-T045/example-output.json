@@ -1,0 +1,34 @@
+{
+  "accepted": [
+    {
+      "device_id": "A",
+      "timestamp": 1,
+      "reading": 20.0
+    },
+    {
+      "device_id": "A",
+      "timestamp": 2,
+      "reading": 21.5
+    }
+  ],
+  "rejected": [
+    {
+      "index": 2,
+      "raw": "{\"device_id\": \"A\", \"timestamp\": 1, \"reading\": 20.0}",
+      "reason": "duplicate device_id/timestamp pair: A/1"
+    },
+    {
+      "index": 3,
+      "raw": "{\"device_id\": \"A\", \"timestamp\": 3, \"reading\": \"bad\"}",
+      "reason": "invalid or missing numeric reading"
+    }
+  ],
+  "adapter_response": {
+    "mode": "simulation",
+    "delivered_count": 2,
+    "timestamps": [
+      1,
+      2
+    ]
+  }
+}
