@@ -467,3 +467,16 @@ Think about how satellite navigation could overcome this? What data does your sa
 ## Assignment
 
 [Investigate function bindings](assignment.md)
+
+## Applied Lab: Invariant and State Trace (`R15-T054`)
+
+See [applied-labs/r15-t054/README.md](applied-labs/r15-t054/README.md) for a local Python 3 standard-library simulation that records an intermediate state trace and verifies invariants against final geofence counts.
+
+* **Invocation:**
+  ```sh
+  python3 -m unittest discover -s 3-transport/lessons/2-store-location-data/applied-labs/r15-t054 -p "test_*.py"
+  ```
+* **Fixture:** `[(15, 75), (10, 70), (21, 75), (100, 75)]` against inclusive rectangle latitude `[10, 20]`, longitude `[70, 80]`.
+* **Expected output:** `["inside", "inside", "outside", "rejected"]`, summary `{"inside": 2, "outside": 1, "rejected": 1}`, and trace invariants holding at every step.
+* **Scope & limitations:** Local in-memory simulation only (no Azure Functions or Blob Storage); the inclusive rectangle is **not** a spherical-distance model.
+
