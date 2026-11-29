@@ -221,3 +221,33 @@ What do you think the future holds for speech recognition?
 ## Assignment
 
 [](assignment.md)
+
+---
+
+## Applied Lab: Offline Sensor-Message Validation (`R15-T045`)
+
+This local lab illustrates message schema validation, `(device_id, timestamp)` identity deduplication, timestamp ordering, and malformed-payload rejection behind a callable service adapter interface—without requiring Azure Speech resources, model downloads, or physical hardware.
+
+> **Simulation / Mock Notice:** [example.py](applied-labs/r15-t045/example.py) uses `deterministic_local_adapter`, an in-memory mock (`"mode": "simulation"`). It does **not** establish real cloud service behavior such as network latency, TLS/API-key authentication, Azure Speech/IoT Hub throttling, cross-batch persistent deduplication, or distributed clock skew.
+
+### Invocation
+
+Run the example against its built-in local fixture (`SAMPLE_FIXTURE`):
+
+```sh
+python3 6-consumer/lessons/1-speech-recognition/applied-labs/r15-t045/example.py
+```
+
+Run the unit test suite ([test_example.py](applied-labs/r15-t045/test_example.py)):
+
+```sh
+python3 -m unittest discover -s 6-consumer/lessons/1-speech-recognition/applied-labs/r15-t045 -p "test_*.py" -v
+```
+
+### Fixture and Expected Output
+
+Given `SAMPLE_FIXTURE` (messages for device `"A"` at timestamps `2`, `1`, duplicate `1`, and a string `"reading": "bad"`):
+
+- `accepted`: ordered by timestamp (`1`, then `2`)
+- `rejected`: duplicate `A/1` and non-numeric reading at index `3`
+- `adapter_response`: `{"mode": "simulation", "delivered_count": 2, "timestamps": [1, 2]}`
