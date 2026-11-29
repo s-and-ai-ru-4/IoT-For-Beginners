@@ -1,0 +1,23 @@
+test_wrong_expected_order (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_order) ... FAIL
+
+======================================================================
+FAIL: test_wrong_expected_order (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jasneetsinghjawa/Desktop/snai tasks 2/IoT-For-Beginners/1-getting-started/lessons/3-sensors-and-actuators/applied-labs/r15-t046/demo_wrong.py", line 10, in test_wrong_expected_order
+    self.assertEqual([m["timestamp"] for m in ok], [2, 1])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [1, 2] != [2, 1]
+
+First differing element 0:
+1
+2
+
+- [1, 2]
++ [2, 1]
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+exit=1

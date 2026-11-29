@@ -215,3 +215,48 @@ For every device you listed, what sensors and actuators are they connected to? W
 ## Assignment
 
 [Research sensors and actuators](assignment.md)
+
+## Applied lab: sensor-message validation (R15-T046)
+
+A local example validates JSON sensor messages (`device_id`, `timestamp`, numeric `reading`), orders accepted messages by timestamp and rejects duplicate device/timestamp pairs. It first implements a correct baseline, then extracts one responsibility, `validate_message`, and a test proves both versions return identical results on every fixture.
+
+- Code: [applied-labs/r15-t046/example.py](applied-labs/r15-t046/example.py)
+- Tests: [applied-labs/r15-t046/test_example.py](applied-labs/r15-t046/test_example.py)
+- Prerequisite: Python 3 only. No device, model download, GPU, paid provider or network is needed.
+
+Run from the repository root:
+cat > 1-getting-started/lessons/3-sensors-and-actuators/applied-labs/r15-t046/README.md << 'EOF'
+# R15-T046: sensor-message validation (refactor example)
+
+## Scope
+A local example that validates JSON sensor messages (`device_id`, `timestamp`, numeric `reading`), orders accepted messages by timestamp and rejects duplicate device/timestamp pairs.
+
+It first implements a correct baseline (`process_baseline`), then extracts one named responsibility (`validate_message`) into `process_refactored`. The tests prove both versions return identical results on every fixture.
+
+## Files
+- `example.py`: baseline and refactored implementations, plus a runnable fixture.
+- `test_example.py`: normal, boundary, failure and before/after equivalence tests.
+- `demo_wrong.py`: a deliberately wrong expectation, outside the `test_*.py` pattern, showing that a wrong result makes the test fail with a non-zero exit.
+
+## Prerequisites
+Python 3 standard library and a local checkout. No device, model download, GPU, paid provider, credentials or network is needed.
+
+## Run
+From the repository root:
+
+    python3 -m unittest discover -s 1-getting-started/lessons/3-sensors-and-actuators/applied-labs/r15-t046 -p "test_*.py"
+
+Run the example directly:
+
+    python3 1-getting-started/lessons/3-sensors-and-actuators/applied-labs/r15-t046/example.py
+
+## Fixture and expected result
+Messages for device A at times 2 then 1, a duplicate A/1, and a message for device B with the string reading `"hot"`.
+
+- A is returned in order 1, 2.
+- The duplicate `A/1` is reported.
+- The string reading is rejected as `reading must be numeric`.
+- The test run reports a nonzero test count and ends with `OK`.
+
+## Limitations
+All inputs are small local simulated fixtures. This example does not establish real device behaviour, timing, network failures, cloud service behaviour or trained-model performance, and it makes no claim about them.

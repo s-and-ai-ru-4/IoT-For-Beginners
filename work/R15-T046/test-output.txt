@@ -1,0 +1,11 @@
+test_refactor_matches_baseline_on_every_fixture (test_example.TestBeforeAfterEquivalence.test_refactor_matches_baseline_on_every_fixture) ... ok
+test_boundary_empty (test_example.TestContract.test_boundary_empty) ... ok
+test_boundary_same_time_different_device (test_example.TestContract.test_boundary_same_time_different_device) ... ok
+test_failure_payloads (test_example.TestContract.test_failure_payloads) ... ok
+test_order_duplicate_and_string_reading (test_example.TestContract.test_order_duplicate_and_string_reading) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
+exit=0
