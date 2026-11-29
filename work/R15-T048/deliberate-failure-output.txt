@@ -1,0 +1,16 @@
+test_wrong_expected_accepted_count (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_accepted_count) ... FAIL
+
+======================================================================
+FAIL: test_wrong_expected_accepted_count (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_accepted_count)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jasneetsinghjawa/Desktop/snai tasks 2/IoT-For-Beginners/6-consumer/lessons/1-speech-recognition/applied-labs/r15-t048/demo_wrong.py", line 10, in test_wrong_expected_accepted_count
+    self.assertEqual(r["accepted"], 100)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+AssertionError: 98 != 100
+
+----------------------------------------------------------------------
+Ran 1 test in 0.002s
+
+FAILED (failures=1)
+exit=1

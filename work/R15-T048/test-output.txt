@@ -1,0 +1,15 @@
+test_bad_payloads_all_rejected (test_example.TestBoundaryAndFailure.test_bad_payloads_all_rejected) ... ok
+test_empty_input (test_example.TestBoundaryAndFailure.test_empty_input) ... ok
+test_same_timestamp_different_device_is_not_duplicate (test_example.TestBoundaryAndFailure.test_same_timestamp_different_device_is_not_duplicate) ... ok
+test_order_duplicate_and_string_reading (test_example.TestContract.test_order_duplicate_and_string_reading) ... ok
+test_each_size_is_correct (test_example.TestExperimentCorrectness.test_each_size_is_correct) ... ok
+test_exact_example_runs_in_fresh_process (test_example.TestExperimentCorrectness.test_exact_example_runs_in_fresh_process) ... ok
+test_experiment_reports_three_sizes_with_valid_timings (test_example.TestExperimentCorrectness.test_experiment_reports_three_sizes_with_valid_timings) ... ok
+test_fixture_input_is_unsorted (test_example.TestExperimentCorrectness.test_fixture_input_is_unsorted) ... ok
+test_fixture_is_deterministic (test_example.TestExperimentCorrectness.test_fixture_is_deterministic) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.029s
+
+OK
+exit=0
