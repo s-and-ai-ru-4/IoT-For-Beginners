@@ -1,0 +1,19 @@
+test_wrong_expected_status (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_status) ... FAIL
+
+======================================================================
+FAIL: test_wrong_expected_status (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_status)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jasneetsinghjawa/Desktop/snai tasks 2/IoT-For-Beginners/4-manufacturing/lessons/3-run-fruit-detector-edge/applied-labs/r15-t049/demo_wrong.py", line 9, in test_wrong_expected_status
+    self.assertEqual(check_scenario(SCENARIOS[2])["status"], "pass")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'review' != 'pass'
+- review
++ pass
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+exit=1

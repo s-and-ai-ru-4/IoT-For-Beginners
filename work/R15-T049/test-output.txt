@@ -1,0 +1,16 @@
+test_empty_input (test_example.TestFailureAndRecovery.test_empty_input) ... ok
+test_non_object_input_is_reported_not_raised (test_example.TestFailureAndRecovery.test_non_object_input_is_reported_not_raised) ... ok
+test_recovery_after_invalid_input (test_example.TestFailureAndRecovery.test_recovery_after_invalid_input) ... ok
+test_exact_example_runs_in_fresh_process (test_example.TestFreshProcess.test_exact_example_runs_in_fresh_process) ... ok
+test_complete_scenario_passes (test_example.TestScenarios.test_complete_scenario_passes) ... ok
+test_each_missing_field_fails_and_names_the_field (test_example.TestScenarios.test_each_missing_field_fails_and_names_the_field) ... ok
+test_residual_risk_without_level_fails (test_example.TestScenarios.test_residual_risk_without_level_fails) ... ok
+test_scenario_without_asset_fails (test_example.TestScenarios.test_scenario_without_asset_fails) ... ok
+test_unrecognised_threat_is_flagged_for_review (test_example.TestScenarios.test_unrecognised_threat_is_flagged_for_review) ... ok
+test_unrelated_control_is_flagged_for_review (test_example.TestScenarios.test_unrelated_control_is_flagged_for_review) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.016s
+
+OK
+exit=0
