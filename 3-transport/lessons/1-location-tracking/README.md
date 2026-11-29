@@ -202,3 +202,16 @@ Write your own NMEA decoder! Rather than relying on third party libraries to dec
 ## Assignment
 
 [Investigate other GPS data](assignment.md)
+
+## Applied Lab: Scenario Assessment (`R15-T050`)
+
+See [applied-labs/r15-t050/README.md](applied-labs/r15-t050/README.md) for a local Python 3 standard-library geofence assessment with three applied questions, written rationales, and executable `unittest` checks.
+
+* **Invocation:**
+  ```sh
+  python3 -m unittest discover -s 3-transport/lessons/1-location-tracking/applied-labs/r15-t050 -p "test_*.py"
+  ```
+* **Fixture:** `[(15, 75), (10, 70), (21, 75), (100, 75)]` against inclusive rectangle latitude `[10, 20]`, longitude `[70, 80]` (plus `inclusive=False` comparison).
+* **Expected output:** `(15, 75) -> inside`, `(10, 70) -> inside` (`outside` when `inclusive=False`), `(21, 75) -> outside`, `(100, 75) -> rejected`.
+* **Scope & limitations:** Local synthetic coordinate simulation only (no GPS hardware or NMEA parsing); the inclusive rectangle is **not** a spherical-distance model.
+
