@@ -435,3 +435,16 @@ The IoT Hub SDK is open source for both Arduino and Python. In the code repos on
 ## Assignment
 
 [Learn about cloud services](assignment.md)
+
+## Applied Lab: Tensor-Shape Contract & Boundary-Case Extension (`R15-T052`)
+
+See [applied-labs/r15-t052/README.md](applied-labs/r15-t052/README.md) for a local Python 3 standard-library simulation of edge preprocessing before cloud upload.
+
+* **Invocation:**
+  ```sh
+  python3 -m unittest discover -s 2-farm/lessons/4-migrate-your-plant-to-the-cloud/applied-labs/r15-t052 -p "test_*.py"
+  ```
+* **Fixture:** `[[[0, 255], [128, 64]]]` (shape `(1, 2, 2)`), smallest valid `[[[0]]]` (`(1, 1, 1)`), and out-of-range pixels (`-1`, `256`).
+* **Expected output:** Preserves shape `(1, 2, 2)` with `0 -> 0.0`, `255 -> 1.0`; rejects pixels outside inclusive `[0, 255]` with `ValueError`.
+* **Scope & limitations:** Local synthetic preprocessing only (no real hardware, no cloud service, and verifies preprocessing only—not model quality).
+
