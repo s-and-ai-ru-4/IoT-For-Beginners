@@ -344,3 +344,16 @@ Azure Maps is particularly useful for working with IoT devices.
 ## Assignment
 
 [Deploy your app](assignment.md)
+
+## Applied Lab: Offline Service Adapter (`R15-T053`)
+
+See [applied-labs/r15-t053/README.md](applied-labs/r15-t053/README.md) for a local Python 3 standard-library simulation that isolates an external geofence service behind a callable interface with a deterministic mock adapter.
+
+* **Invocation:**
+  ```sh
+  python3 -m unittest discover -s 3-transport/lessons/3-visualize-location-data/applied-labs/r15-t053 -p "test_*.py"
+  ```
+* **Fixture:** `[(15, 75), (10, 70), (21, 75), (100, 75)]` against inclusive rectangle latitude `[10, 20]`, longitude `[70, 80]`.
+* **Expected output:** `["inside", "inside", "outside", "rejected"]`.
+* **Scope & limitations:** Uses a deterministic local mock adapter (`mock_geofence_service`)—not a real cloud/Azure Maps service—and an inclusive rectangle, which is **not** a spherical-distance model.
+
