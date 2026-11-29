@@ -1,0 +1,33 @@
+{
+  "python": "3.14.7",
+  "note": "timings are machine-specific and not asserted by the tests",
+  "results": [
+    {
+      "size": 10,
+      "accepted": 8,
+      "duplicates": 1,
+      "string_readings": 1,
+      "sorted_ascending": true,
+      "best_seconds": 7.9170276876539e-06,
+      "slowdown_vs_smallest": 1.0
+    },
+    {
+      "size": 100,
+      "accepted": 98,
+      "duplicates": 1,
+      "string_readings": 1,
+      "sorted_ascending": true,
+      "best_seconds": 7.287500193342566e-05,
+      "slowdown_vs_smallest": 9.204843636844872
+    },
+    {
+      "size": 1000,
+      "accepted": 998,
+      "duplicates": 1,
+      "string_readings": 1,
+      "sorted_ascending": true,
+      "best_seconds": 0.0007580829842481762,
+      "slowdown_vs_smallest": 95.75348402915887
+    }
+  ]
+}
