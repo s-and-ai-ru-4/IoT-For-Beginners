@@ -1,0 +1,27 @@
+test_wrong_expected_order (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_order) ... FAIL
+
+======================================================================
+FAIL: test_wrong_expected_order (demo_wrong.TestDeliberatelyWrong.test_wrong_expected_order)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/jasneetsinghjawa/Desktop/snai tasks 2/IoT-For-Beginners/4-manufacturing/lessons/2-check-fruit-from-device/applied-labs/r15-t047/demo_wrong.py", line 11, in test_wrong_expected_order
+    self.assertEqual(order, [("A", 2), ("A", 1)])
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: Lists differ: [('A', 1), ('A', 2)] != [('A', 2), ('A', 1)]
+
+First differing element 0:
+('A', 1)
+('A', 2)
+
+- [('A', 1), ('A', 2)]
+?        ^         ^
+
++ [('A', 2), ('A', 1)]
+?        ^         ^
+
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)
+exit=1
