@@ -1,0 +1,39 @@
+{
+  "baseline": {
+    "accepted": [
+      {
+        "device_id": "A",
+        "timestamp": 1,
+        "reading": 19.0
+      },
+      {
+        "device_id": "A",
+        "timestamp": 2,
+        "reading": 20.5
+      }
+    ],
+    "errors": [
+      "duplicate A/1",
+      "reading must be numeric"
+    ]
+  },
+  "refactored": {
+    "accepted": [
+      {
+        "device_id": "A",
+        "timestamp": 1,
+        "reading": 19.0
+      },
+      {
+        "device_id": "A",
+        "timestamp": 2,
+        "reading": 20.5
+      }
+    ],
+    "errors": [
+      "duplicate A/1",
+      "reading must be numeric"
+    ]
+  },
+  "equivalent": true
+}
