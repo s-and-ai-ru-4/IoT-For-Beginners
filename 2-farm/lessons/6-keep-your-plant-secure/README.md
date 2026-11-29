@@ -231,3 +231,16 @@ You can find plenty of documentation, tutorials and guides on the Azure Portal i
 ## Assignment
 
 [Build a new IoT device](assignment.md)
+
+## Applied Lab: Refactor the Teaching Example (`R15-T055`)
+
+See [applied-labs/r15-t055/README.md](applied-labs/r15-t055/README.md) for a local Python 3 standard-library simulation of JSON telemetry validation, `(device_id, timestamp)` deduplication, and timestamp ordering before and after extracting `validate_message`.
+
+* **Invocation:**
+  ```sh
+  python3 -m unittest discover -s 2-farm/lessons/6-keep-your-plant-secure/applied-labs/r15-t055 -p "test_*.py"
+  ```
+* **Fixture:** Four JSON messages for device `"A"`: timestamps `2`, `1`, duplicate `1`, and timestamp `3` with string reading `"420"`.
+* **Expected output:** Accepted timestamps `[1, 2]`, duplicate `[("A", 1)]` reported, string reading rejected, and identical results between baseline and refactored implementations.
+* **Scope & limitations:** Local structural validation and in-memory deduplication only—no real X.509 certificates, encryption, or cloud IoT Hub verification.
+
