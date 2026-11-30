@@ -18,6 +18,8 @@ This lesson was taught as part of the [Hello IoT series](https://youtube.com/pla
 
 ## Introduction
 
+> **Local teaching example:** [R15-T038: Validate and order sensor messages](applied-labs/r15-t038/README.md) uses JSON fixtures to check identity, timestamps, readings, duplicates, and recovery after an invalid message. It simulates messages locally and does not communicate with real sensors or hardware.
+
 This lesson introduces two of the important concepts for your IoT device - sensors and actuators. You will also get hands on with them both, adding a light sensor to your IoT project, then adding an LED controlled by light levels, effectively building a nightlight.
 
 In this lesson we'll cover:

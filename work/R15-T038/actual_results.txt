@@ -1,0 +1,29 @@
+{
+  "accepted": [
+    {
+      "device_id": "A",
+      "timestamp": 1,
+      "reading": 21.5
+    },
+    {
+      "device_id": "A",
+      "timestamp": 2,
+      "reading": 22.5
+    },
+    {
+      "device_id": "A",
+      "timestamp": 3,
+      "reading": 23.0
+    }
+  ],
+  "errors": [
+    {
+      "index": 2,
+      "error": "duplicate device_id/timestamp pair"
+    },
+    {
+      "index": 3,
+      "error": "reading must be a finite number"
+    }
+  ]
+}

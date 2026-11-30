@@ -1,0 +1,1 @@
+Expected: accepted device A timestamps are ordered 1, 2, 3 with readings 21.5, 22.5, 23.0. Duplicate A/1 is reported; the string reading is rejected; the subsequent valid A/3 message is accepted.
