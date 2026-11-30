@@ -1,0 +1,1 @@
+{"required_fields":["asset","threat","control","residual_risk"],"cases":["complete fictional scenario","scenario with missing asset","complete fields with control unrelated to named threat"]}

@@ -16,6 +16,8 @@ This video gives an overview of the Azure speech services, covering speech to te
 
 ## Introduction
 
+> **Local teaching example:** [R15-T035: Review translation security scenarios](applied-labs/r15-t035/README.md) checks the structure of fictional scenarios about translation assets, threats, controls, and residual risk. It cannot judge whether an explanation is convincing or replace human security review.
+
 In the last 3 lessons you learned about converting speech to text, language understanding, and converting text to speech, all powered by AI. One other area of human communication that AI can help with is language translation - converting from one language to another, such as from English to French.
 
 In this lesson you will learn about using AI to translate text, allowing your smart timer to interact with users in multiple languages.
