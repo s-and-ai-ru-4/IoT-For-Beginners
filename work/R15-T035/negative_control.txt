@@ -1,0 +1,15 @@
+...F
+======================================================================
+FAIL: test_unrelated_control_is_flagged_for_review (test_example.ScenarioRubricTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/negative-R15-T035/test_example.py", line 24, in test_unrelated_control_is_flagged_for_review
+    self.assertFalse(result["ok"])
+AssertionError: True is not false
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+FAILED (failures=1)
+
+intentional_wrong_expected_value_exit=1

@@ -1,0 +1,1 @@
+Expected: three complete fictional scenarios pass; removing asset fails with a missing/empty asset error; an unrelated control remains structurally complete and is flagged for human review. Baseline and extracted checker results match on the fixture.

@@ -1,0 +1,3 @@
+{'section': 'translation services', 'ok': True, 'errors': [], 'review': []}
+{'section': 'application translations', 'ok': True, 'errors': [], 'review': []}
+{'section': 'AI translation service', 'ok': True, 'errors': [], 'review': []}
