@@ -1,0 +1,1 @@
+Expected: center (15,75) inside; inclusive boundary (10,70) inside; (21,75) outside; invalid latitude 100 raises ValueError. The rectangle is not a spherical-distance model.
