@@ -268,3 +268,16 @@ For these, find if there are sensors that can measure them. What about actuators
 ## Assignment
 
 [Visualize GDD data using a Jupyter Notebook](assignment.md)
+
+## Applied Lab: Growing-Degree Calculation — Failure and Recovery (`R15-T028`)
+
+See [applied-labs/r15-t028/README.md](applied-labs/r15-t028/README.md) for a local Python 3 standard-library simulation of daily GDD aggregation (`max(0, (minimum + maximum) / 2 - base)`) with input validation and error recovery.
+
+* **Invocation:**
+  ```sh
+  python3 2-farm/lessons/1-predict-plant-growth/applied-labs/r15-t028/example.py
+  python3 -m unittest discover -s 2-farm/lessons/1-predict-plant-growth/applied-labs/r15-t028 -p "test_*.py"
+  ```
+* **Fixture (local simulation):** With `base = 10` °C, normal days `(8, 16)`, `(12, 20)`, `(2, 8)` and a recovery sequence containing an inverted range `(18, 12)` and a missing `maximum` (`None`) followed by valid `(12, 20)`.
+* **Expected output:** Normal days contribute `2.0`, `6.0`, `0.0` (total `8.0`). Invalid/missing records (`minimum > maximum` or `None`) are rejected with an explanatory error message, and accumulation recovers on the next valid record `(12, 20)` for a total of `8.0`.
+* **Scope & limitations:** Local simulated fixtures only (Python 3 standard library); does not use real temperature sensors, MQTT telemetry, CSV ingestion, cloud services, or upper-temperature cutoff variants.

@@ -1,0 +1,3 @@
+Normal fixture (base=10): contributions [2.0, 6.0, 0.0], total 8.0, errors [].
+Boundary: daily_gdd(10, 10, 10)=0.0, daily_gdd(14, 14, 10)=4.0, daily_gdd(-4, 2, 10)=0.0.
+Invalid: daily_gdd(16, 8, 10) raises ValueError; failure_and_recovery rejects inverted (18, 12) and missing maximum (None) with explanatory errors, then recovers on (12, 20) for contributions [2.0, 6.0] and total 8.0.

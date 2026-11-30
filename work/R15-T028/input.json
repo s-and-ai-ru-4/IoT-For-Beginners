@@ -1,0 +1,39 @@
+{
+  "base_c": 10.0,
+  "normal_fixture": [
+    [
+      8,
+      16
+    ],
+    [
+      12,
+      20
+    ],
+    [
+      2,
+      8
+    ]
+  ],
+  "recovery_fixture": [
+    {
+      "day": "2026-05-01",
+      "minimum": 8,
+      "maximum": 16
+    },
+    {
+      "day": "2026-05-02",
+      "minimum": 18,
+      "maximum": 12
+    },
+    {
+      "day": "2026-05-03",
+      "minimum": 10,
+      "maximum": null
+    },
+    {
+      "day": "2026-05-04",
+      "minimum": 12,
+      "maximum": 20
+    }
+  ]
+}
