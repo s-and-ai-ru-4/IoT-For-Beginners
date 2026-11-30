@@ -1,0 +1,15 @@
+....F
+======================================================================
+FAIL: test_normal_fixture_confusion_matrix_and_metrics (test_example.ClassificationEvaluationTests.test_normal_fixture_confusion_matrix_and_metrics)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/j8/n_tvc2_s1zx7frdgqmtmff6m0000gn/T/tmp.o9w9uTW79J/test_example.py", line 34, in test_normal_fixture_confusion_matrix_and_metrics
+    self.assertEqual(result["precision"], 0.9)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 0.5 != 0.9
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+FAILED (failures=1)
+negative_control_exit_code=1

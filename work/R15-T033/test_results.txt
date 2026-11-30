@@ -1,0 +1,10 @@
+test_boundary_no_positive_predictions_and_no_actual_positives (test_example.ClassificationEvaluationTests.test_boundary_no_positive_predictions_and_no_actual_positives) ... ok
+test_failure_invalid_labels_empty_and_length_mismatch (test_example.ClassificationEvaluationTests.test_failure_invalid_labels_empty_and_length_mismatch) ... ok
+test_fresh_process_execution (test_example.ClassificationEvaluationTests.test_fresh_process_execution) ... ok
+test_intermediate_trace_steps_and_broken_invariant_detection (test_example.ClassificationEvaluationTests.test_intermediate_trace_steps_and_broken_invariant_detection) ... ok
+test_normal_fixture_confusion_matrix_and_metrics (test_example.ClassificationEvaluationTests.test_normal_fixture_confusion_matrix_and_metrics) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.017s
+
+OK
