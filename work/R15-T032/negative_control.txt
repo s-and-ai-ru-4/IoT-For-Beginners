@@ -1,0 +1,18 @@
+....F
+======================================================================
+FAIL: test_required_cases_inside_boundary_outside_and_rejected (test_example.GeofenceComparisonTests.test_required_cases_inside_boundary_outside_and_rejected)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/j8/n_tvc2_s1zx7frdgqmtmff6m0000gn/T/tmp.m6M4jywQ1P/test_example.py", line 29, in test_required_cases_inside_boundary_outside_and_rejected
+    self.assertEqual(classify_geofence_direct(21, 75), "inside")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'outside' != 'inside'
+- outside
++ inside
+
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.019s
+
+FAILED (failures=1)
+negative_control_exit_code=1

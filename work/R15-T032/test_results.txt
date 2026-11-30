@@ -1,0 +1,10 @@
+test_all_four_boundaries_inclusive_and_just_outside (test_example.GeofenceComparisonTests.test_all_four_boundaries_inclusive_and_just_outside) ... ok
+test_direct_matches_independent_midpoint_and_expected_table (test_example.GeofenceComparisonTests.test_direct_matches_independent_midpoint_and_expected_table) ... ok
+test_fresh_process_execution (test_example.GeofenceComparisonTests.test_fresh_process_execution) ... ok
+test_reject_invalid_coordinates_and_non_numeric_values (test_example.GeofenceComparisonTests.test_reject_invalid_coordinates_and_non_numeric_values) ... ok
+test_required_cases_inside_boundary_outside_and_rejected (test_example.GeofenceComparisonTests.test_required_cases_inside_boundary_outside_and_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.018s
+
+OK

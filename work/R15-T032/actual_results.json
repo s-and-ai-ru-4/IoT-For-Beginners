@@ -1,0 +1,80 @@
+{
+  "simulation": true,
+  "model_note": "Inclusive rectangular teaching geofence lat [10, 20], lon [70, 80]; NOT a spherical-distance model.",
+  "all_agree": true,
+  "matches_expected_table": true,
+  "comparisons": [
+    {
+      "label": "interior_point",
+      "latitude": 15,
+      "longitude": 75,
+      "direct": "inside",
+      "independent_midpoint": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true
+    },
+    {
+      "label": "boundary_sw_corner",
+      "latitude": 10,
+      "longitude": 70,
+      "direct": "inside",
+      "independent_midpoint": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true
+    },
+    {
+      "label": "boundary_ne_corner",
+      "latitude": 20,
+      "longitude": 80,
+      "direct": "inside",
+      "independent_midpoint": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true
+    },
+    {
+      "label": "outside_north",
+      "latitude": 21,
+      "longitude": 75,
+      "direct": "outside",
+      "independent_midpoint": "outside",
+      "expected": "outside",
+      "approaches_agree": true,
+      "matches_expected": true
+    },
+    {
+      "label": "outside_west",
+      "latitude": 15,
+      "longitude": 69,
+      "direct": "outside",
+      "independent_midpoint": "outside",
+      "expected": "outside",
+      "approaches_agree": true,
+      "matches_expected": true
+    },
+    {
+      "label": "invalid_latitude_high",
+      "latitude": 100,
+      "longitude": 75,
+      "direct": "rejected",
+      "independent_midpoint": "rejected",
+      "expected": "rejected",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "error": "Invalid latitude 100.0: must be within [-90.0, 90.0]."
+    },
+    {
+      "label": "invalid_longitude_low",
+      "latitude": 15,
+      "longitude": -181,
+      "direct": "rejected",
+      "independent_midpoint": "rejected",
+      "expected": "rejected",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "error": "Invalid longitude -181.0: must be within [-180.0, 180.0]."
+    }
+  ]
+}

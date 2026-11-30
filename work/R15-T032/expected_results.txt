@@ -1,0 +1,1 @@
+(15, 75) -> inside; (10, 70) -> inside; (20, 80) -> inside; (21, 75) -> outside; (15, 69) -> outside; (100, 75) -> rejected; (15, -181) -> rejected. Direct bounds check, independent midpoint check, and expected-result table all agree (all_agree=True, matches_expected_table=True).
