@@ -1,0 +1,11 @@
+test_boundary_unrelated_policy_review_vs_fail_and_invalid_policy (test_example.SecurityScenarioRubricTests.test_boundary_unrelated_policy_review_vs_fail_and_invalid_policy) ... ok
+test_failure_non_mapping_and_whitespace_fields (test_example.SecurityScenarioRubricTests.test_failure_non_mapping_and_whitespace_fields) ... ok
+test_fresh_process_execution (test_example.SecurityScenarioRubricTests.test_fresh_process_execution) ... ok
+test_missing_asset_reports_asset_field (test_example.SecurityScenarioRubricTests.test_missing_asset_reports_asset_field) ... ok
+test_three_applied_questions_executable_checks (test_example.SecurityScenarioRubricTests.test_three_applied_questions_executable_checks) ... ok
+test_three_fictional_scenarios_pass_fail_and_review (test_example.SecurityScenarioRubricTests.test_three_fictional_scenarios_pass_fail_and_review) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.018s
+
+OK

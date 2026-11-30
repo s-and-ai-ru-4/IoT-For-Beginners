@@ -1,0 +1,18 @@
+.....F
+======================================================================
+FAIL: test_three_fictional_scenarios_pass_fail_and_review (test_example.SecurityScenarioRubricTests.test_three_fictional_scenarios_pass_fail_and_review)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/j8/n_tvc2_s1zx7frdgqmtmff6m0000gn/T/tmp.SKCPZj8qhu/test_example.py", line 31, in test_three_fictional_scenarios_pass_fail_and_review
+    self.assertEqual(statuses["voice-impersonation-unrelated-control"], "pass")
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'review' != 'pass'
+- review
++ pass
+
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+FAILED (failures=1)
+negative_control_exit_code=1

@@ -1,0 +1,25 @@
+{
+  "scenarios": [
+    {
+      "id": "spoken-feedback-ssml-complete",
+      "asset": "Smart speaker SSML text-to-speech pipeline and timer confirmation audio",
+      "threat": "SSML injection alters spoken timer feedback or inserts deceptive pauses",
+      "control": "XML-escape user-supplied timer labels and validate SSML tags against an allowlist",
+      "residual_risk": "Low: validated SSML blocks tag injection, though locale text ambiguity still needs review"
+    },
+    {
+      "id": "timer-endpoint-missing-asset",
+      "asset": "",
+      "threat": "Unauthenticated REST endpoint call triggers or cancels the device timer",
+      "control": "Require a scoped bearer token and validate timer duration bounds on the REST endpoint",
+      "residual_risk": "Medium: stolen tokens remain valid until rotation"
+    },
+    {
+      "id": "voice-impersonation-unrelated-control",
+      "asset": "Voice-triggered smart assistant account and spoken confirmation flow",
+      "threat": "Voice cloning and deepfake impersonation spoof the user identity",
+      "control": "Enforce TLS 1.3 on static weather icon image downloads",
+      "residual_risk": "High: transport security for icon downloads does not mitigate voice impersonation"
+    }
+  ]
+}
