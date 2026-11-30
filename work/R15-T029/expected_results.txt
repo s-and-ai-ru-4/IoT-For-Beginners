@@ -1,0 +1,2 @@
+Contract fixture: accepted timestamps [1, 2, 3] for device A with readings [0.85, 0.92, 0.94]; 2 errors (duplicate_pair A/1, invalid_reading 'ripe').
+Controlled experiment (sizes 10, 100, 1000): acceptance_rate=0.7 (accepted 7/70/700, duplicates 2/20/200, invalid_reading 1/10/100), ordered_and_unique=True at every size, elapsed time grows with input size.

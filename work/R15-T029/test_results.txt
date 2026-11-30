@@ -1,0 +1,11 @@
+test_boundary_different_devices_same_timestamp_and_numeric_edge_values (test_example.SensorMessageValidationTests.test_boundary_different_devices_same_timestamp_and_numeric_edge_values) ... ok
+test_contract_ordering_duplicate_and_string_reading (test_example.SensorMessageValidationTests.test_contract_ordering_duplicate_and_string_reading) ... ok
+test_controlled_experiment_three_sizes_correctness_invariants (test_example.SensorMessageValidationTests.test_controlled_experiment_three_sizes_correctness_invariants) ... ok
+test_failure_malformed_json_missing_fields_bool_and_non_finite (test_example.SensorMessageValidationTests.test_failure_malformed_json_missing_fields_bool_and_non_finite) ... ok
+test_fresh_process_execution (test_example.SensorMessageValidationTests.test_fresh_process_execution) ... ok
+test_invalid_experiment_size_rejected (test_example.SensorMessageValidationTests.test_invalid_experiment_size_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.030s
+
+OK

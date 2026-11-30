@@ -1,0 +1,76 @@
+{
+  "simulation": true,
+  "contract_example": {
+    "accepted": [
+      {
+        "device_id": "A",
+        "timestamp": 1,
+        "reading": 0.85
+      },
+      {
+        "device_id": "A",
+        "timestamp": 2,
+        "reading": 0.92
+      },
+      {
+        "device_id": "A",
+        "timestamp": 3,
+        "reading": 0.94
+      }
+    ],
+    "errors": [
+      {
+        "index": 2,
+        "category": "duplicate_pair",
+        "error": "Duplicate (device_id, timestamp) pair: (A, 1)."
+      },
+      {
+        "index": 3,
+        "category": "invalid_reading",
+        "error": "reading must be a finite number."
+      }
+    ],
+    "metrics": {
+      "total_input": 5,
+      "accepted_count": 3,
+      "error_count": 2,
+      "duplicate_count": 1,
+      "invalid_reading_count": 1
+    }
+  },
+  "experiment": [
+    {
+      "input_size": 10,
+      "accepted_count": 7,
+      "duplicate_count": 2,
+      "invalid_reading_count": 1,
+      "error_count": 3,
+      "acceptance_rate": 0.7,
+      "ordered_and_unique": true,
+      "best_of_5_ms": 0.0101,
+      "relative_time_vs_smallest": 1.0
+    },
+    {
+      "input_size": 100,
+      "accepted_count": 70,
+      "duplicate_count": 20,
+      "invalid_reading_count": 10,
+      "error_count": 30,
+      "acceptance_rate": 0.7,
+      "ordered_and_unique": true,
+      "best_of_5_ms": 0.0967,
+      "relative_time_vs_smallest": 9.57
+    },
+    {
+      "input_size": 1000,
+      "accepted_count": 700,
+      "duplicate_count": 200,
+      "invalid_reading_count": 100,
+      "error_count": 300,
+      "acceptance_rate": 0.7,
+      "ordered_and_unique": true,
+      "best_of_5_ms": 0.961,
+      "relative_time_vs_smallest": 95.15
+    }
+  ]
+}
