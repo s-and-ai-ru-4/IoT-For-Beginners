@@ -202,3 +202,16 @@ Write your own NMEA decoder! Rather than relying on third party libraries to dec
 ## Assignment
 
 [Investigate other GPS data](assignment.md)
+
+## Applied Lab: Geofence Membership — Compare Two Approaches (`R15-T032`)
+
+See [applied-labs/r15-t032/README.md](applied-labs/r15-t032/README.md) for a local Python 3 standard-library simulation comparing a direct inclusive rectangular geofence (`latitude [10, 20]`, `longitude [70, 80]`) against an independent midpoint-offset calculation and an explicit expected-result table.
+
+* **Invocation:**
+  ```sh
+  python3 3-transport/lessons/1-location-tracking/applied-labs/r15-t032/example.py
+  python3 -m unittest discover -s 3-transport/lessons/1-location-tracking/applied-labs/r15-t032 -p "test_*.py"
+  ```
+* **Fixture (local simulation):** Coordinate pairs `(15, 75)`, `(10, 70)`, `(20, 80)`, `(21, 75)`, `(15, 69)`, `(100, 75)`, and `(15, -181)` in `(latitude, longitude)` order.
+* **Expected output:** `(15, 75)` and boundaries `(10, 70)`, `(20, 80)` classify as `inside`; `(21, 75)` and `(15, 69)` classify as `outside`; invalid coordinates `(100, 75)` and `(15, -181)` are `rejected` (`ValueError`). Direct check, independent midpoint check, and expected-result table agree on all inputs (`all_agree: true`, `matches_expected_table: true`).
+* **Scope & limitations:** Local simulated coordinate fixtures only (Python 3 standard library); **this rectangular fixture is not a spherical-distance model** and does not use real GPS hardware, NMEA serial streams, or cloud services.

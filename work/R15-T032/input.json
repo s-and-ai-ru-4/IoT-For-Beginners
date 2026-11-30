@@ -1,0 +1,56 @@
+{
+  "bounds": {
+    "lat": [
+      10,
+      20
+    ],
+    "lon": [
+      70,
+      80
+    ]
+  },
+  "fixture": [
+    {
+      "label": "interior_point",
+      "latitude": 15,
+      "longitude": 75,
+      "expected": "inside"
+    },
+    {
+      "label": "boundary_sw_corner",
+      "latitude": 10,
+      "longitude": 70,
+      "expected": "inside"
+    },
+    {
+      "label": "boundary_ne_corner",
+      "latitude": 20,
+      "longitude": 80,
+      "expected": "inside"
+    },
+    {
+      "label": "outside_north",
+      "latitude": 21,
+      "longitude": 75,
+      "expected": "outside"
+    },
+    {
+      "label": "outside_west",
+      "latitude": 15,
+      "longitude": 69,
+      "expected": "outside"
+    },
+    {
+      "label": "invalid_latitude_high",
+      "latitude": 100,
+      "longitude": 75,
+      "expected": "rejected"
+    },
+    {
+      "label": "invalid_longitude_low",
+      "latitude": 15,
+      "longitude": -181,
+      "expected": "rejected"
+    }
+  ]
+}
