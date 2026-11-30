@@ -1,0 +1,15 @@
+..F.
+======================================================================
+FAIL: test_contract_and_shape (test_example.NormalizeBatchTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/negative-R15-T034/test_example.py", line 10, in test_contract_and_shape
+    self.assertEqual(normalized[0][0][0], 9.0)
+AssertionError: 0.0 != 9.0
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+FAILED (failures=1)
+
+intentional_wrong_expected_value_exit=1
