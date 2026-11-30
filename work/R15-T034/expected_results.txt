@@ -1,0 +1,1 @@
+Expected: shape (1, 2, 2); normalized pixels [[0.0, 1.0], [128/255, 64/255]]; local adapter accepts shape (1, 2, 2). Negative and >255 pixels raise ValueError.
