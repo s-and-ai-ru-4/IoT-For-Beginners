@@ -1,0 +1,68 @@
+{
+  "configurations": [
+    {
+      "name": "minimal",
+      "ok": true,
+      "summary": {
+        "command": "python3",
+        "args": [
+          "app.py"
+        ],
+        "environment_keys": [],
+        "environment_values": {}
+      }
+    },
+    {
+      "name": "with_named_keys",
+      "ok": true,
+      "summary": {
+        "command": "python3",
+        "args": [
+          "app.py",
+          "--port",
+          "8080"
+        ],
+        "environment_keys": [
+          "API_TOKEN",
+          "MODE"
+        ],
+        "environment_values": {
+          "API_TOKEN": "<redacted>",
+          "MODE": "<redacted>"
+        }
+      }
+    },
+    {
+      "name": "invalid_argument_string",
+      "ok": false,
+      "errors": [
+        "args must be an array of strings"
+      ]
+    }
+  ],
+  "comparison": [
+    {
+      "name": "minimal",
+      "ok": true,
+      "argument_count": 1,
+      "environment_key_count": 0,
+      "errors": []
+    },
+    {
+      "name": "with_named_keys",
+      "ok": true,
+      "argument_count": 3,
+      "environment_key_count": 2,
+      "errors": []
+    },
+    {
+      "name": "invalid_argument_string",
+      "ok": false,
+      "argument_count": null,
+      "environment_key_count": 0,
+      "errors": [
+        "args must be an array of strings"
+      ]
+    }
+  ]
+}

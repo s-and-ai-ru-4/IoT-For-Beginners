@@ -15,6 +15,8 @@ This lesson was taught as part of the [IoT for Beginners Project 2 - Digital Agr
 
 ## Introduction
 
+> **Local teaching example:** [R15-T037: Validate a launch configuration](applied-labs/r15-t037/README.md) checks a command, argument list, and named environment keys while redacting values. It never launches a process and does not validate a real cloud deployment.
+
 In the last lesson, you learned how to connect your plant soil moisture monitoring and relay control to a cloud-based IoT service. The next step is to move the server code that controls the timing of the relay to the cloud. In this lesson you will learn how to do this using serverless functions.
 
 In this lesson we'll cover:

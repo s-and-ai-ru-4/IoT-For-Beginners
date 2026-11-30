@@ -1,0 +1,1 @@
+{"cases":[{"name":"minimal","command":"python3","args":["app.py"],"env":{}},{"name":"named_keys","command":"python3","args":["app.py","--port","8080"],"env":{"API_TOKEN":"sample-secret","MODE":"demo"}},{"name":"invalid_args","command":"python3","args":"app.py","env":{}}]}

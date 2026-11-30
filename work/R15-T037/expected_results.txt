@@ -1,0 +1,1 @@
+Expected: minimal and named-key configurations pass; the single-string args configuration fails. Valid summaries preserve command/argument boundaries, name environment keys, redact every value, and do not launch a process. Comparison counts: valid cases have 1 and 3 arguments; invalid args count is not applicable.
