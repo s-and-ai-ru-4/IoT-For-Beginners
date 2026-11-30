@@ -230,3 +230,16 @@ Try it out and see what the predictions are. You can find images to try with usi
 ## Assignment
 
 [Train your classifier for multiple fruits and vegetables](assignment.md)
+
+## Applied Lab: Classification Evaluation — Invariant and State Trace (`R15-T033`)
+
+See [applied-labs/r15-t033/README.md](applied-labs/r15-t033/README.md) for a local Python 3 standard-library simulation of binary confusion-matrix evaluation (`TP`, `FN`, `FP`, `TN`), precision/recall with an explicit zero-denominator policy, and per-step state-trace invariants.
+
+* **Invocation:**
+  ```sh
+  python3 4-manufacturing/lessons/1-train-fruit-detector/applied-labs/r15-t033/example.py
+  python3 -m unittest discover -s 4-manufacturing/lessons/1-train-fruit-detector/applied-labs/r15-t033 -p "test_*.py"
+  ```
+* **Fixture (local simulation):** Normal balanced binary fixture `y_true = [1, 1, 0, 0]`, `y_pred = [1, 0, 1, 0]`, and zero-positive-prediction boundary `y_true = [1, 0, 1, 0]`, `y_pred = [0, 0, 0, 0]`.
+* **Expected output:** Normal fixture produces `TP = 1`, `FN = 1`, `FP = 1`, `TN = 1`, `precision = 0.5`, `recall = 0.5`; zero-positive-prediction boundary produces `precision = 0.0` (zero-denominator policy triggered) and `recall = 0.0`. All intermediate trace steps satisfy cumulative count and metric invariants.
+* **Scope & limitations:** Local simulated binary `{0, 1}` labels only (Python 3 standard library); does not train or call Custom Vision models, use GPUs or real camera hardware, or make claims about trained fruit-detector performance.
