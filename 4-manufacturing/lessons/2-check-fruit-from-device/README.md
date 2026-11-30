@@ -156,3 +156,16 @@ You trained your custom vision model using the portal. This relies on having ima
 ## Assignment
 
 [Respond to classification results](assignment.md)
+
+## Applied Lab: Sensor-Message Validation — Evaluation Experiment (`R15-T029`)
+
+See [applied-labs/r15-t029/README.md](applied-labs/r15-t029/README.md) for a local Python 3 standard-library simulation of JSON sensor-message validation (`device_id`, `timestamp`, finite numeric `reading`), duplicate rejection, timestamp ordering, and a controlled 3-size comparison (`10`, `100`, `1000` messages).
+
+* **Invocation:**
+  ```sh
+  python3 4-manufacturing/lessons/2-check-fruit-from-device/applied-labs/r15-t029/example.py
+  python3 -m unittest discover -s 4-manufacturing/lessons/2-check-fruit-from-device/applied-labs/r15-t029 -p "test_*.py"
+  ```
+* **Fixture (local simulation):** Contract fixture sending device `A` at timestamps `2`, `1`, duplicate `1`, string reading `"ripe"` at `3`, and valid `3`, plus deterministic synthetic batches of `10`, `100`, and `1000` JSON messages.
+* **Expected output:** Contract fixture returns accepted messages for `A` ordered at timestamps `1, 2, 3` (`readings` `0.85, 0.92, 0.94`) and reports 2 errors (`duplicate_pair` for `A/1`, `invalid_reading` for `"ripe"`). Experiment sizes `10`, `100`, `1000` maintain exact `0.7` acceptance (`7`, `70`, `700` accepted; `2`, `20`, `200` duplicates; `1`, `10`, `100` string rejections) with runtime scaling with input size.
+* **Scope & limitations:** Local simulated JSON fixtures only (Python 3 standard library); does not connect to camera hardware, Custom Vision prediction endpoints, or cloud services, and makes no claim about fruit-classifier model accuracy.

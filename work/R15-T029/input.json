@@ -1,0 +1,14 @@
+{
+  "contract_fixture": [
+    "{\"device_id\": \"A\", \"timestamp\": 2, \"reading\": 0.92}",
+    "{\"device_id\": \"A\", \"timestamp\": 1, \"reading\": 0.85}",
+    "{\"device_id\": \"A\", \"timestamp\": 1, \"reading\": 0.99}",
+    "{\"device_id\": \"A\", \"timestamp\": 3, \"reading\": \"ripe\"}",
+    "{\"device_id\": \"A\", \"timestamp\": 3, \"reading\": 0.94}"
+  ],
+  "experiment_sizes": [
+    10,
+    100,
+    1000
+  ]
+}
