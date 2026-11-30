@@ -10,6 +10,8 @@
 
 ## Introduction
 
+> **Local teaching example:** [R15-T036: Classify a rectangular geofence](applied-labs/r15-t036/README.md) shows inclusive latitude and longitude bounds using local records. This teaching rectangle is not a spherical-distance model or a live location service.
+
 In the last lesson, you learned how to use a GPS sensor to capture location data. To use this data to visualize the location of a truck laden with food, and it's journey, it needs to be sent to an IoT service in the cloud, and then stored somewhere.
 
 In this lesson you will learn about the different ways to store IoT data, and learn how to store data from your IoT service using serverless code.
