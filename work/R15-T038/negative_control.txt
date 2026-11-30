@@ -1,0 +1,22 @@
+..F
+======================================================================
+FAIL: test_order_duplicate_bad_reading_and_recovery (test_example.SensorMessageTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/negative-R15-T038/test_example.py", line 9, in test_order_duplicate_bad_reading_and_recovery
+    self.assertEqual([m["timestamp"] for m in result["accepted"]], [2, 1, 3])
+AssertionError: Lists differ: [1, 2, 3] != [2, 1, 3]
+
+First differing element 0:
+1
+2
+
+- [1, 2, 3]
++ [2, 1, 3]
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+FAILED (failures=1)
+
+intentional_wrong_expected_value_exit=1
