@@ -1,0 +1,10 @@
+test_boundary_equal_min_max_and_below_base (test_example.GrowingDegreeDaysTests.test_boundary_equal_min_max_and_below_base) ... ok
+test_fresh_process_execution (test_example.GrowingDegreeDaysTests.test_fresh_process_execution) ... ok
+test_invalid_and_missing_data_then_recovery_on_next_valid_input (test_example.GrowingDegreeDaysTests.test_invalid_and_missing_data_then_recovery_on_next_valid_input) ... ok
+test_normal_fixture_contributions_and_total (test_example.GrowingDegreeDaysTests.test_normal_fixture_contributions_and_total) ... ok
+test_reject_minimum_greater_than_maximum (test_example.GrowingDegreeDaysTests.test_reject_minimum_greater_than_maximum) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.021s
+
+OK

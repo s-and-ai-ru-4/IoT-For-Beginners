@@ -1,0 +1,15 @@
+...F.
+======================================================================
+FAIL: test_normal_fixture_contributions_and_total (test_example.GrowingDegreeDaysTests.test_normal_fixture_contributions_and_total)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/var/folders/j8/n_tvc2_s1zx7frdgqmtmff6m0000gn/T/tmp.qCl43DUhTQ/test_example.py", line 30, in test_normal_fixture_contributions_and_total
+    self.assertEqual(result["total_gdd"], 99.0)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 8.0 != 99.0
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.023s
+
+FAILED (failures=1)
+negative_control_exit_code=1
