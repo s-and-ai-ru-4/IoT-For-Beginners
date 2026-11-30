@@ -1,0 +1,83 @@
+{
+  "simulation": true,
+  "note": "Structural rubric check only; human review judges explanation quality.",
+  "evaluation": {
+    "results": [
+      {
+        "id": "spoken-feedback-ssml-complete",
+        "status": "pass",
+        "missing_fields": [],
+        "matched_terms": [
+          "allowlist",
+          "escape",
+          "ssml",
+          "timer",
+          "validate",
+          "xml"
+        ],
+        "reason": "All required fields present and control aligns structurally with threat; human review still judges explanation quality.",
+        "human_review_required": false
+      },
+      {
+        "id": "timer-endpoint-missing-asset",
+        "status": "fail",
+        "missing_fields": [
+          "asset"
+        ],
+        "matched_terms": [],
+        "reason": "Missing or empty required field(s): asset.",
+        "human_review_required": true
+      },
+      {
+        "id": "voice-impersonation-unrelated-control",
+        "status": "review",
+        "missing_fields": [],
+        "matched_terms": [],
+        "reason": "Control appears unrelated to the named threat; flagged for human review.",
+        "human_review_required": true
+      }
+    ],
+    "counts": {
+      "pass": 1,
+      "fail": 1,
+      "review": 1
+    }
+  },
+  "applied_questions": [
+    {
+      "id": "Q1-predict-output",
+      "question": "Predict the rubric status for scenario 'spoken-feedback-ssml-complete'.",
+      "expected": "pass",
+      "actual": "pass",
+      "passed": true,
+      "rationale": "All four fields (asset, threat, control, residual_risk) are non-empty and the control terms (xml, ssml, allowlist) match the SSML injection threat."
+    },
+    {
+      "id": "Q2-diagnose-failure",
+      "question": "Diagnose why scenario 'timer-endpoint-missing-asset' fails the rubric.",
+      "expected": [
+        "fail",
+        [
+          "asset"
+        ]
+      ],
+      "actual": [
+        "fail",
+        [
+          "asset"
+        ]
+      ],
+      "passed": true,
+      "rationale": "The 'asset' field is empty, so structural validation fails immediately even though threat, control, and residual_risk are populated."
+    },
+    {
+      "id": "Q3-boundary-policy",
+      "question": "Choose the boundary policy ('review' vs 'fail') when an unrelated control is submitted in 'voice-impersonation-unrelated-control'.",
+      "expected": "review",
+      "actual": "review",
+      "strict_policy_actual": "fail",
+      "passed": true,
+      "rationale": "Flagging unrelated controls as 'review' is preferred over auto-failing because the keyword table is a shallow structural heuristic; human reviewers must judge whether an unfamiliar phrasing still mitigates the threat."
+    }
+  ]
+}

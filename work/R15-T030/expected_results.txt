@@ -1,0 +1,2 @@
+Scenarios: pass=1 (spoken-feedback-ssml-complete), fail=1 (timer-endpoint-missing-asset, missing_fields=['asset']), review=1 (voice-impersonation-unrelated-control).
+Applied questions: Q1-predict-output='pass', Q2-diagnose-failure=['fail', ['asset']], Q3-boundary-policy='review' (vs 'fail' under strict policy).

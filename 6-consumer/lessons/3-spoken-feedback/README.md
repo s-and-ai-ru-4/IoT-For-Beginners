@@ -126,3 +126,16 @@ SSML has ways to change how words are spoken, such as adding emphasis to certain
 ## Assignment
 
 [Cancel the timer](assignment.md)
+
+## Applied Lab: Security-Scenario Rubric — Scenario Assessment (`R15-T030`)
+
+See [applied-labs/r15-t030/README.md](applied-labs/r15-t030/README.md) for a local Python 3 standard-library structural rubric checker over three fictional spoken-feedback security scenarios and three applied assessment questions.
+
+* **Invocation:**
+  ```sh
+  python3 6-consumer/lessons/3-spoken-feedback/applied-labs/r15-t030/example.py
+  python3 -m unittest discover -s 6-consumer/lessons/3-spoken-feedback/applied-labs/r15-t030 -p "test_*.py"
+  ```
+* **Fixture (local simulation):** Three fictional scenarios encoded with `asset`, `threat`, `control`, and `residual_risk`: `spoken-feedback-ssml-complete`, `timer-endpoint-missing-asset` (empty `asset`), and `voice-impersonation-unrelated-control` (TLS control paired with a voice-cloning threat).
+* **Expected output:** Evaluation counts `{"pass": 1, "fail": 1, "review": 1}` (complete scenario passes, missing-asset scenario fails naming `asset`, unrelated-control scenario is flagged for human review), plus all three applied questions (`Q1-predict-output`, `Q2-diagnose-failure`, `Q3-boundary-policy`) passing their executable checks.
+* **Scope & limitations:** Fictional local simulation only (Python 3 standard library); verifies structural completeness and keyword alignment only—human review judges explanation quality, and no real hardware, speech service, or trained-model performance is claimed.
