@@ -172,3 +172,12 @@ How can machine translations benefit other IoT applications beyond smart devices
 ## Assignment
 
 [Build a universal translator](assignment.md)
+
+## Applied Lab: Security-Scenario Rubric (R15-T058)
+
+See [applied-labs/r15-t058/README.md](applied-labs/r15-t058/README.md) for a local Python 3 standard-library structural rubric checker over three fictional multi-language IoT scenarios, demonstrating failure on a missing `asset` and recovery on the next valid input.
+
+- **Invocation:** `python3 6-consumer/lessons/4-multiple-language-support/applied-labs/r15-t058/example.py`
+- **Fixture:** `S2-missing-asset` -> `fail`, `S1-complete` -> `pass`, `S3-unrelated-control` -> `flag_for_review`.
+- **Checks:** `python3 -m unittest discover -s 6-consumer/lessons/4-multiple-language-support/applied-labs/r15-t058 -p "test_*.py"`
+- **Scope/Limitations:** Fictional local scenarios only; human review judges the explanation. No real hardware or cloud-service claims.

@@ -1,0 +1,30 @@
+{
+  "failure_case": {
+    "scenario": "S2-missing-asset",
+    "result": {
+      "status": "fail",
+      "errors": [
+        "missing or empty required field: asset"
+      ],
+      "flags": []
+    }
+  },
+  "recovery_case": {
+    "scenario": "S1-complete",
+    "result": {
+      "status": "pass",
+      "errors": [],
+      "flags": []
+    }
+  },
+  "flagged_case": {
+    "scenario": "S3-unrelated-control",
+    "result": {
+      "status": "flag_for_review",
+      "errors": [],
+      "flags": [
+        "control appears unrelated to threat 'eavesdropping'; flagged for human review"
+      ]
+    }
+  }
+}
