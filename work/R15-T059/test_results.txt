@@ -1,0 +1,11 @@
+test_q1_predict_output_ordering (test_example.TestScenarioAssessment.test_q1_predict_output_ordering)
+Q1 (Predict output): A at times 2 then 1 returns in order 1, 2. ... ok
+test_q2_diagnose_failure_string_reading_and_duplicate (test_example.TestScenarioAssessment.test_q2_diagnose_failure_string_reading_and_duplicate)
+Q2 (Diagnose failure): duplicate A/1 is reported and string reading is rejected. ... ok
+test_q3_boundary_policy_bool_rejected (test_example.TestScenarioAssessment.test_q3_boundary_policy_bool_rejected)
+Q3 (Boundary policy): boolean reading is rejected rather than coerced to 0/1. ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK

@@ -453,3 +453,12 @@ Try running an MQTT broker yourself using [Mosquitto](https://www.mosquitto.org)
 ## Assignment
 
 [Compare and contrast MQTT with other communication protocols](assignment.md)
+
+## Applied Lab: Sensor-Message Validation & Scenario Assessment (R15-T059)
+
+See [applied-labs/r15-t059/README.md](applied-labs/r15-t059/README.md) for a local Python 3 standard-library simulation of JSON telemetry validation, timestamp ordering, deduplication, and three applied assessment checks.
+
+- **Invocation:** `python3 1-getting-started/lessons/4-connect-internet/applied-labs/r15-t059/example.py`
+- **Fixture:** `A` at timestamps `2`, `1`, duplicate `1`, and `3` with string reading `"23.0"` -> `accepted` ordered `[1, 2]`, `1` duplicate, `1` rejected.
+- **Checks:** `python3 -m unittest discover -s 1-getting-started/lessons/4-connect-internet/applied-labs/r15-t059 -p "test_*.py"`
+- **Scope/Limitations:** Local simulated JSON payloads only; no real MQTT broker, network, or hardware claims.
