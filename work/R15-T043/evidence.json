@@ -1,0 +1,103 @@
+{
+  "task_id": "R15-T043",
+  "disclaimer": "Simulation notice: This inclusive rectangular fixture (latitude [10, 20], longitude [70, 80]) is a flat bounding-box teaching example and is NOT a spherical-distance model.",
+  "bounds": {
+    "lat": [
+      10.0,
+      20.0
+    ],
+    "lon": [
+      70.0,
+      80.0
+    ]
+  },
+  "tool_versions": {
+    "python": "3.14.7",
+    "git": "git version 2.54.0 (Apple Git-157)",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O"
+  },
+  "checks": {
+    "unittest": {
+      "command": "python3 -m unittest discover -s 3-transport/lessons/4-geofences/applied-labs/r15-t043 -p \"test_*.py\" -v",
+      "returncode": 0,
+      "test_count": 8,
+      "output": "test_cli_runs_cleanly_in_fresh_process (test_example.RectangularGeofenceTests.test_cli_runs_cleanly_in_fresh_process) ... ok\ntest_compare_approaches_agrees_with_expected_table (test_example.RectangularGeofenceTests.test_compare_approaches_agrees_with_expected_table) ... ok\ntest_deliberate_wrong_result_fails_verification (test_example.RectangularGeofenceTests.test_deliberate_wrong_result_fails_verification) ... ok\ntest_disclaimer_states_non_spherical_model (test_example.RectangularGeofenceTests.test_disclaimer_states_non_spherical_model) ... ok\ntest_inclusive_boundary_10_70 (test_example.RectangularGeofenceTests.test_inclusive_boundary_10_70) ... ok\ntest_inside_point_15_75 (test_example.RectangularGeofenceTests.test_inside_point_15_75) ... ok\ntest_invalid_latitude_100_is_rejected (test_example.RectangularGeofenceTests.test_invalid_latitude_100_is_rejected) ... ok\ntest_outside_point_21_75 (test_example.RectangularGeofenceTests.test_outside_point_21_75) ... ok\n\n----------------------------------------------------------------------\nRan 8 tests in 0.029s\n\nOK"
+    },
+    "example_cli": {
+      "command": "python3 3-transport/lessons/4-geofences/applied-labs/r15-t043/example.py --json",
+      "returncode": 0
+    },
+    "negative_wrong_result_check": {
+      "returncode": 1,
+      "failed_as_expected": true
+    }
+  },
+  "inputs_expected_vs_actual": [
+    {
+      "label": "interior_center",
+      "lat": 15.0,
+      "lon": 75.0,
+      "direct": "inside",
+      "independent": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": null
+    },
+    {
+      "label": "boundary_sw",
+      "lat": 10.0,
+      "lon": 70.0,
+      "direct": "inside",
+      "independent": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": null
+    },
+    {
+      "label": "boundary_ne",
+      "lat": 20.0,
+      "lon": 80.0,
+      "direct": "inside",
+      "independent": "inside",
+      "expected": "inside",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": null
+    },
+    {
+      "label": "outside_north",
+      "lat": 21.0,
+      "lon": 75.0,
+      "direct": "outside",
+      "independent": "outside",
+      "expected": "outside",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": null
+    },
+    {
+      "label": "outside_west",
+      "lat": 15.0,
+      "lon": 69.5,
+      "direct": "outside",
+      "independent": "outside",
+      "expected": "outside",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": null
+    },
+    {
+      "label": "invalid_lat_100",
+      "lat": 100.0,
+      "lon": 75.0,
+      "direct": "rejected",
+      "independent": "rejected",
+      "expected": "rejected",
+      "approaches_agree": true,
+      "matches_expected": true,
+      "reason": "Invalid latitude 100.0: must be within [-90, 90]."
+    }
+  ]
+}
