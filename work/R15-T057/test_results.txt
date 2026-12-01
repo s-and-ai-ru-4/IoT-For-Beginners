@@ -1,0 +1,9 @@
+test_boundary_thresholds_retain_state (test_example.TestSoilMoistureHysteresis.test_boundary_thresholds_retain_state) ... ok
+test_contract_sequence (test_example.TestSoilMoistureHysteresis.test_contract_sequence) ... ok
+test_out_of_range_and_non_int_rejected (test_example.TestSoilMoistureHysteresis.test_out_of_range_and_non_int_rejected) ... ok
+test_three_config_evaluation (test_example.TestSoilMoistureHysteresis.test_three_config_evaluation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.000s
+
+OK

@@ -264,3 +264,12 @@ Read up on the hardware and protocols used by sensors and actuators:
 ## Assignment
 
 [Calibrate your sensor](assignment.md)
+
+## Applied Lab: Moisture-Control Hysteresis (R15-T057)
+
+See [applied-labs/r15-t057/README.md](applied-labs/r15-t057/README.md) for a local Python 3 standard-library simulation of soil-moisture hysteresis (`< 300` -> `on`, `> 600` -> `off`, `300..600` -> retain) and a three-configuration transition-count comparison.
+
+- **Invocation:** `python3 2-farm/lessons/2-detect-soil-moisture/applied-labs/r15-t057/example.py`
+- **Fixture:** `[700, 250, 400, 650]` starting `off` -> `['off', 'on', 'on', 'off']`; `300` and `600` retain previous state.
+- **Checks:** `python3 -m unittest discover -s 2-farm/lessons/2-detect-soil-moisture/applied-labs/r15-t057 -p "test_*.py"`
+- **Scope/Limitations:** Local simulated integer readings (`0..1023`) only; no real sensor hardware or cloud service claims.

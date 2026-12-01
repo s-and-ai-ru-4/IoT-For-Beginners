@@ -1,0 +1,63 @@
+{
+  "contract_sample": [
+    "off",
+    "on",
+    "on",
+    "off"
+  ],
+  "experiment_sequence": [
+    700,
+    250,
+    400,
+    550,
+    350,
+    650
+  ],
+  "comparisons": [
+    {
+      "config": "narrow_band",
+      "low_threshold": 400,
+      "high_threshold": 500,
+      "states": [
+        "off",
+        "on",
+        "on",
+        "off",
+        "on",
+        "off"
+      ],
+      "transitions": 4,
+      "on_steps": 3
+    },
+    {
+      "config": "default_band",
+      "low_threshold": 300,
+      "high_threshold": 600,
+      "states": [
+        "off",
+        "on",
+        "on",
+        "on",
+        "on",
+        "off"
+      ],
+      "transitions": 2,
+      "on_steps": 4
+    },
+    {
+      "config": "wide_band",
+      "low_threshold": 200,
+      "high_threshold": 700,
+      "states": [
+        "off",
+        "off",
+        "off",
+        "off",
+        "off",
+        "off"
+      ],
+      "transitions": 0,
+      "on_steps": 0
+    }
+  ]
+}
