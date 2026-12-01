@@ -452,6 +452,20 @@ Earlier in this lesson you used curl to query a geofence to see if a point was l
 
 > 💁 You can find this code in the [code/functions](code/functions) folder.
 
+## Applied Local Example (Simulation): Rectangular Geofence Comparison
+
+For an offline, Python 3 standard-library-only walkthrough that reinforces coordinate ordering and boundary inclusion without cloud credentials, see [Applied Lab R15-T043](applied-labs/r15-t043/README.md) ([example.py](applied-labs/r15-t043/example.py)).
+
+* **Simulation notice & limitations:** This example uses an **inclusive rectangular teaching geofence** (`latitude [10, 20]`, `longitude [70, 80]`). It is a local flat bounding-box simulation and is **not** a spherical-distance model, does not support arbitrary GeoJSON polygons or search buffers, and makes no claims about Azure Maps or physical GPS hardware.
+* **How it illustrates this lesson:** GeoJSON polygons use `[longitude, latitude]` order, whereas telemetry payloads and API queries name `lat` and `lon` explicitly. The local fixture enforces `(lat, lon)` validation and compares a direct bounds check against an independent center/half-span calculation and an expected-result table on identical inputs.
+* **Prerequisites:** Python 3 standard library only.
+* **Exact invocation:**
+  ```sh
+  python3 3-transport/lessons/4-geofences/applied-labs/r15-t043/example.py
+  python3 -m unittest discover -s 3-transport/lessons/4-geofences/applied-labs/r15-t043 -p "test_*.py"
+  ```
+* **Fixture & expected output:** `(15.0, 75.0)` and boundary `(10.0, 70.0)` classify as `inside`; `(21.0, 75.0)` classifies as `outside`; invalid latitude `(100.0, 75.0)` is `rejected`. Both approaches agree with the expected-result table.
+
 ---
 
 ## 🚀 Challenge
