@@ -611,3 +611,12 @@ Do some timings and compare if the call to your edge device is faster or slower 
 ## Assignment
 
 [Run other services on the edge](assignment.md)
+
+## Applied Lab: Security-Scenario Rubric & Table Comparison (R15-T060)
+
+See [applied-labs/r15-t060/README.md](applied-labs/r15-t060/README.md) for a local Python 3 standard-library structural rubric checker over three fictional edge-detector scenarios, comparing `check_scenario_direct` against `EXPECTED_RESULT_TABLE`.
+
+- **Invocation:** `python3 4-manufacturing/lessons/3-run-fruit-detector-edge/applied-labs/r15-t060/example.py`
+- **Fixture:** `E1-complete` -> `pass`, `E2-missing-asset` -> `fail`, `E3-unrelated-control` -> `flag_for_review`.
+- **Checks:** `python3 -m unittest discover -s 4-manufacturing/lessons/3-run-fruit-detector-edge/applied-labs/r15-t060 -p "test_*.py"`
+- **Scope/Limitations:** Fictional local scenarios only; human review judges the explanation. No real hardware or model-performance claims.

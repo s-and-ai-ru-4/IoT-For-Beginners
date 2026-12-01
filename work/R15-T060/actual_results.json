@@ -1,0 +1,20 @@
+[
+  {
+    "id": "E1-complete",
+    "direct": "pass",
+    "expected_table": "pass",
+    "match": true
+  },
+  {
+    "id": "E2-missing-asset",
+    "direct": "fail",
+    "expected_table": "fail",
+    "match": true
+  },
+  {
+    "id": "E3-unrelated-control",
+    "direct": "flag_for_review",
+    "expected_table": "flag_for_review",
+    "match": true
+  }
+]
