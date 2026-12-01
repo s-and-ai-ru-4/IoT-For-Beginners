@@ -175,3 +175,12 @@ Maybe even take this further and detect stock side by side on the same shelf, an
 ## Assignment
 
 [Use your object detector on the edge](assignment.md)
+
+## Applied Lab: Sensor-Message Validation (R15-T056)
+
+See [applied-labs/r15-t056/README.md](applied-labs/r15-t056/README.md) for a local Python 3 standard-library simulation of JSON telemetry validation, timestamp ordering, and `(device_id, timestamp)` deduplication.
+
+- **Invocation:** `python3 5-retail/lessons/2-check-stock-device/applied-labs/r15-t056/example.py`
+- **Fixture:** `A` at timestamps `2`, `1`, duplicate `1`, and `3` with string reading `"bad"` -> `accepted` ordered `[1, 2]`, `1` duplicate, `1` rejected.
+- **Checks:** `python3 -m unittest discover -s 5-retail/lessons/2-check-stock-device/applied-labs/r15-t056 -p "test_*.py"`
+- **Scope/Limitations:** Local simulated JSON fixtures only; no real hardware, cloud service, or trained-model claims.

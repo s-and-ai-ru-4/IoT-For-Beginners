@@ -1,0 +1,8 @@
+test_empty_input_boundary (test_example.TestSensorMessageValidation.test_empty_input_boundary) ... ok
+test_malformed_json_and_bool_rejected (test_example.TestSensorMessageValidation.test_malformed_json_and_bool_rejected) ... ok
+test_worked_example_regression (test_example.TestSensorMessageValidation.test_worked_example_regression) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.000s
+
+OK
